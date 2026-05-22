@@ -1,0 +1,3 @@
+node_modules/
+*.log
+# Generated parser source IS committed (src/) — Zed compiles it directly.

@@ -1,0 +1,29 @@
+{
+  "name": "tree-sitter-fsh",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for FHIR Shorthand (FSH 3.0.0)",
+  "license": "MIT",
+  "author": "Sergej Suskov <sergej.suskov@gmail.com>",
+  "keywords": [
+    "tree-sitter",
+    "parser",
+    "fsh",
+    "fhir",
+    "fhir-shorthand"
+  ],
+  "scripts": {
+    "generate": "tree-sitter generate",
+    "test": "tree-sitter test"
+  },
+  "tree-sitter": [
+    {
+      "scope": "source.fsh",
+      "file-types": [
+        "fsh"
+      ]
+    }
+  ],
+  "devDependencies": {
+    "tree-sitter-cli": "^0.26.9"
+  }
+}
